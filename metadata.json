@@ -1,0 +1,6 @@
+{
+  "name": "Navneet AI",
+  "description": "A Siri-like voice assistant powered by Gemini. Click the orb, hear 'Yes boss, I am listening', and talk with Navneet.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
